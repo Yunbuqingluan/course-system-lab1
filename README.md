@@ -90,6 +90,9 @@ COURSE_DB_PASSWORD=<your-db-password>     # 占位符，真实值不要提交
 - 功能层面暂无已知缺陷；T01–T15 及扩展场景均已通过。
 - 本机原 MySQL 系统服务因 `Data\auto.cnf` 权限问题未使用，改用独立数据目录实例；这不影响实验，但每次开机需按 `db/README.md` 手动启动。
 - 本机保留的 Tomcat 9 / JDK 21 与本实验无关，实验必须使用 Tomcat 10.1.62 / JDK 17。
-- 真实数据库密码只在本机环境变量和 `setenv.bat` 中；提交到 GitHub 前必须改为占位符。
+- 真实数据库密码只在本机环境变量和 `setenv.bat` 中；仓库内仅保留占位符，未上传真实凭证或会话 ID。
 
-> 待办：创建个人 GitHub 仓库（建议私有），上传完整项目 + 根目录四个 ZIP + 运行截图，提交仓库 URL 并确认教师可访问。
+## GitHub 仓库
+- 地址：`https://github.com/Yunbuqingluan/course-system-lab1`（公开，`main` 分支）。
+- 指南 12.1 建议私有，这里设为公开以便教师直接访问完整项目与四个 ZIP；如教师另有要求可再改回私有并授权。
+- 仓库根目录包含 `pom.xml`、`README.md`、`db/`、`src/`、四个 ZIP、`screenshots/` 与 `.gitignore`；不含 `target/`、JDK/Tomcat、IDE 缓存、第三方 JAR 或真实凭证。
