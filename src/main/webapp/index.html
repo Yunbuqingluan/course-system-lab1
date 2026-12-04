@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="高校选课系统学生登录">
+  <title>高校选课系统 - 登录</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="brand">
+      <div class="brand-mark" aria-hidden="true">课</div>
+      <div>
+        <p class="brand-name">高校选课系统</p>
+        <p class="brand-sub">Course Selection System</p>
+      </div>
+    </header>
+
+    <main class="card login-card">
+      <div class="card-head">
+        <h1>学生登录</h1>
+        <p>请输入学号与密码继续</p>
+      </div>
+
+      <form id="loginForm" autocomplete="off">
+        <div class="field">
+          <label for="studentId">学号</label>
+          <input id="studentId" name="studentId" type="text" required maxlength="32"
+                 placeholder="例如 20260001" autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="password">密码</label>
+          <input id="password" name="password" type="password" required maxlength="128"
+                 placeholder="请输入密码" autocomplete="current-password">
+        </div>
+        <button id="loginBtn" class="primary" type="submit">登录</button>
+      </form>
+
+      <p id="message" class="message" role="alert" aria-live="polite"></p>
+
+      <div class="demo-hint">
+        <span class="hint-title">测试账号（虚构教学数据）</span>
+        <span>20260001 / demo123</span>
+        <span>20260002 / demo456</span>
+      </div>
+
+      <p class="card-foot"><a href="./courses.html">查看可选课程 →</a></p>
+    </main>
+
+    <footer class="page-foot">WEB 应用开发 · 实验一</footer>
+  </div>
+
+  <script src="./js/login.js"></script>
+</body>
+</html>
