@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="高校选课系统可选课程">
+  <title>高校选课系统 - 可选课程</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="courses-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand small">
+        <div class="brand-mark" aria-hidden="true">课</div>
+        <div>
+          <p class="brand-name">高校选课系统</p>
+          <p class="brand-sub">Course Selection System</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="welcome" class="welcome"></span>
+        <a class="topbar-link" href="./index.html">返回登录页</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell wide-shell">
+    <section class="card courses-card">
+      <div class="card-head row">
+        <div>
+          <h1>可选课程</h1>
+          <p>以下课程仍有剩余名额</p>
+        </div>
+        <span id="status" class="message" role="status" aria-live="polite"></span>
+      </div>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">◇</div>
+        <p>暂无可选课程</p>
+        <span>当前没有剩余名额大于 0 的课程</span>
+      </div>
+
+      <div id="tableWrap" class="table-wrap">
+        <table id="courseTable">
+          <thead>
+            <tr>
+              <th>课程编号</th>
+              <th>课程名称</th>
+              <th>任课教师</th>
+              <th>学分</th>
+              <th>容量</th>
+              <th>剩余名额</th>
+            </tr>
+          </thead>
+          <tbody id="courseRows"></tbody>
+        </table>
+      </div>
+
+      <p class="card-foot muted">共 <span id="courseCount">0</span> 门可选课程 · 数据来自实时数据库查询</p>
+    </section>
+  </main>
+
+  <script src="./js/courses.js"></script>
+</body>
+</html>
